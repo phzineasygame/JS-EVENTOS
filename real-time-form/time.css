@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+#result {
+    font-size: 20px;
+    color: black;
+    margin-top: 10px;
+}
+
+/* Classe para quando ultrapassar 10 letras */
+.vermelho {
+    color: red;
+}

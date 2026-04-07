@@ -1,0 +1,13 @@
+#square {
+    width: 200px;
+    height: 200px;
+    background-color: lightgray;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+    cursor: pointer;
+}
